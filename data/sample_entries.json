@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2022-05-05T21:22:11",
+    "title": "First micro experiment",
+    "note": "Measured how long it takes to gather scattered ideas.",
+    "tags": ["brainstorm", "timing"]
+  },
+  {
+    "timestamp": "2022-05-07T02:45:38",
+    "title": "Sketch CLI",
+    "note": "Outline CLI commands before I dive into coding.",
+    "tags": ["planning", "cli"]
+  }
+]
